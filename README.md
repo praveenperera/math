@@ -6,6 +6,7 @@ Research by [Praveen Perera](https://github.com/praveenperera) on discrete mathe
 
 | Paper | Main result | Read | Cite |
 | --- | --- | --- | --- |
+| [Randomized bin stretching](randomized-bin-stretching/) | For items in thirds, the optimal strategy needs exactly ⌊m/2⌋ + 1 deterministic policies for m bins. | [PDF](randomized-bin-stretching/paper.pdf) | [Zenodo](https://doi.org/10.5281/zenodo.25212111) |
 | [PRISM shared coin](shared-coin/) | The proof gives the minimum probability that all processes return one from every reachable state. | [PDF](shared-coin/paper.pdf) | [Zenodo](https://doi.org/10.5281/zenodo.25211451) |
 | [Labeled chip-firing](chip-firing/) | With three chips per branch, the probability of a standard tableau tends to zero as the star grows. | [PDF](https://github.com/praveenperera/labeled-chip-firing-proofs/releases/download/v1.0.1/paper.pdf) | [Zenodo](https://doi.org/10.5281/zenodo.25203794) |
 | [Greedy switch scheduling](greedy-scheduling/) | Every fixed priority order for GM and CGU has tight competitive ratio 3 at speedup one. | [PDF](https://github.com/praveenperera/cioq-greedy-tightness/releases/download/v1.0.1/paper.pdf) | [Zenodo](https://doi.org/10.5281/zenodo.25203799) |
