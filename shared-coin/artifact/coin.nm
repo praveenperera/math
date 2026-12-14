@@ -1,0 +1,22 @@
+// count the six local states of PRISM coin8.nm
+mdp
+const int N;
+const int K;
+const int cap = 2*(K+1)*N;
+module counts
+    x : [0..cap] init (K+1)*N;
+    f : [0..N] init N;
+    t : [0..N] init 0;
+    h : [0..N] init 0;
+    c : [0..N] init 0;
+    z : [0..N] init 0;
+    o : [0..N] init 0;
+    [] f>0 -> 0.5:(f'=f-1)&(t'=t+1) + 0.5:(f'=f-1)&(h'=h+1);
+    [] t>0 & x>0 -> (x'=x-1)&(t'=t-1)&(c'=c+1);
+    [] h>0 & x<cap -> (x'=x+1)&(h'=h-1)&(c'=c+1);
+    [] c>0 & x<=N -> (c'=c-1)&(z'=z+1);
+    [] c>0 & x>=cap-N -> (c'=c-1)&(o'=o+1);
+    [] c>0 & x>N & x<cap-N -> (c'=c-1)&(f'=f+1);
+    [done] z+o=N -> true;
+endmodule
+label "target" = o=N;
